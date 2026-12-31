@@ -36,8 +36,7 @@ class Shansita:
     name        = "Shansita S"
     location    = "Chennai, India"
     degree      = "B.Tech CSE - Cybersecurity & IoT (2023-2027)"
-    cgpa        = 9.67  # Top of the class
-
+    
     focus       = ["AI Agents", "IoT Systems", "Cybersecurity", "Full-Stack Dev"]
     currently   = "Building AI-powered systems that secure & optimize the real world"
 
